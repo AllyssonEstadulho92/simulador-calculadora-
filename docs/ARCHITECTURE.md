@@ -34,3 +34,7 @@ As estruturas de histórico, versões persistidas, e reconciliação descritas a
 ## Revisão de interface remota 0.2.1
 
 `index.html` mantém os cinco painéis e a navegação existentes. Iconografia SVG embutida, sem fontes de ícones, dependências, scripts externos ou novos pedidos de rede. CSS com numerais tabulares, colunas flexíveis e valores alinhados, tratamento de texto longo e safe area móvel. Critérios demonstrativos em `details` nativo, com bases e operações separadas. O HTML continua demonstrativo e sem ligação ao motor. GitHub Pages ativo; não é armazenamento privado.
+
+## Auditoria manual 0.2.2
+
+`index.html` acrescenta funções puras cents, compare, totals, minutes, clock e shift, bem como camada DOM independente, sem modificar o script anterior. Map em memória indexado por dia substitui o registo desse dia, sem duplicar contagem. O resumo da assiduidade é refletido em Conferência; não origina remunerações automáticas. A comparação usa inteiros em cêntimos e sinais explícitos; alimentação em cartão excluída do banco. Campos em branco produzem null; zero exige entrada explícita. A evidência é declarativa e exige estado e tipo. Sem upload, armazenamento ou transmissão dos campos; os links de fontes são abertos apenas mediante interação. Sem backend, autenticação, histórico persistente, motor fiscal integrado ou testes físicos. A interface mantém a versão de demonstração de dezembro de 2026.
