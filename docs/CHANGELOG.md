@@ -27,3 +27,10 @@
 - Corrigida apresentação do desconto total com sinal negativo e identificação da demonstração pública.
 - Verificações estáticas concluídas; testes de browser e publicação efetiva por confirmar.
 - Sem alterações ao motor salarial remoto 0.2.0. Versões locais posteriores ainda não integradas.
+
+## 0.2.2 — 28/11/2026 (auditoria manual remota)
+- Calendário: registo previsto/realizado, pausas, mudança de dia, comparação com minutos RH e totais conhecidos.
+- Conferência: 13 rubricas manuais, diferenças exatas, líquido declarado e depósitos/cartão separados, ligação à assiduidade.
+- Critérios documentais e referências legais, sem presumir regras da empresa.
+- Registos temporários em memória e aviso explícito de demonstração; sem dados reais no código ou transmissão dos campos.
+- 21 verificações de funções puras aprovadas; verificações estáticas de IDs e menus. Browser e integração completa pendentes. Motor remoto inalterado.
