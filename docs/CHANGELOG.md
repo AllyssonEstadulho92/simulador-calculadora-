@@ -20,3 +20,10 @@
 - Envio ao repositório autorizado, sem publicação da aplicação.
 - Verificado novamente: 40 testes aprovados, HTML inalterado, GitHub Pages desativado antes do envio.
 - Atualizada apenas documentação de continuidade; código e versão preservados.
+
+## 0.2.1 — 28/11/2026 (revisão visual remota)
+- Aplicados ícones SVG, alinhamento de valores, melhor espaçamento, percentagem de assiduidade e critérios expansíveis.
+- Preservados menus, dados demonstrativos, modo escuro e comportamento do calendário.
+- Corrigida apresentação do desconto total com sinal negativo e identificação da demonstração pública.
+- Verificações estáticas concluídas; testes de browser e publicação efetiva por confirmar.
+- Sem alterações ao motor salarial remoto 0.2.0. Versões locais posteriores ainda não integradas.
