@@ -9,3 +9,7 @@ Cobertura: valor hora, aritmética e entradas inválidas, mês completo e bissex
 Regressão visual: `cmp` confirmou igualdade binária entre os dois HTML; SHA-256 em ambos 6f3c28295953a0d93b2ea560a0c0a1618c50451ef76d613e0b0fcd22b127669d. Não foi repetido teste de renderização nesta etapa, nem testada integração UI, persistência, WCAG, iPhone físico ou segurança de aplicação completa. Não foram efetuadas chamadas de rede pelo motor. Não foi executado teste com recibos ou tabelas oficiais integrais.
 
 Logs completos em `docs/TEST_RESULTS.txt` e `docs/DEMO_RESULTS.txt`.
+
+## Auditoria 0.2.2 — 28/11/2026
+
+21 verificações de funções puras executadas durante a preparação do HTML: decimal com vírgula e ponto, zero explícito, campo vazio, excesso de casas decimais, negativo inválido, notação científica inválida, sinal da diferença, diferença desconhecida, cartão excluído do líquido, total incompleto, pausa paga, turno noturno, sem turno explícito, turno vazio, horário invertido, pausas excessivas, pausas desconhecidas, conflito sem turno, minutos zero, minutos fracionários inválidos. 21/21 passaram. Verificação estática final: 127 IDs únicos e 5 menus; script original preservado antes da ligação adicional. Sem chamadas de rede ou armazenamento nos campos de auditoria. Não foi executado o conjunto de testes Node anterior, nem testes DOM, browser, Safari, WCAG ou auditoria de segurança integral nesta revisão. Os 21 resultados não substituem testes de integração.
