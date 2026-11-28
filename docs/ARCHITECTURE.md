@@ -30,3 +30,7 @@ Segurança: dados de teste sintéticos; nenhum recibo em Git; sem integrações 
 - `index.html`: protótipo aprovado, inalterado. Não importa os módulos. Nenhuma camada de armazenamento, autenticação, backend, importação, PWA ou rede implementada.
 
 As estruturas de histórico, versões persistidas, e reconciliação descritas acima continuam propostas. A versão de perfil cobre um mês inteiro; mudanças intra-mês exigem futura regra de proporcionalidade. Não existe livro persistente de transferências nem deduplicação entre meses. O motor não garante validade legal apenas por receber metadados de confirmação.
+
+## Revisão de interface remota 0.2.1
+
+`index.html` mantém os cinco painéis e a navegação existentes. Iconografia SVG embutida, sem fontes de ícones, dependências, scripts externos ou novos pedidos de rede. CSS com numerais tabulares, colunas flexíveis e valores alinhados, tratamento de texto longo e safe area móvel. Critérios demonstrativos em `details` nativo, com bases e operações separadas. O HTML continua demonstrativo e sem ligação ao motor. GitHub Pages ativo; não é armazenamento privado.
