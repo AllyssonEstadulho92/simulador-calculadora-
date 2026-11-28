@@ -20,3 +20,7 @@
 
 ## D15 — Revisão visual remota 0.2.1 (28/11/2026)
 Aprovada a proposta de interface mais limpa e iconografia linear. Mantêm-se dados fictícios, navegação, tema escuro e motor remoto existente. Adotados SVG inline e numerais tabulares para não depender de fontes externas. Critérios em secção expansível para explicar o exemplo sem sobrecarregar o resumo. Valores não confirmados não são substituídos por zero. Não é uma integração com os motores locais posteriores.
+
+## D16 — Auditoria manual 0.2.2
+
+Por minimização de dados num site público, usar exclusivamente dados sintéticos nesta fase e manter registos só em memória; recarregar elimina-os. Não recolher identificação nem anexos. Valores previstos e de recibo são fornecidos manualmente, com zero explícito; ajustes negativos são registados como magnitudes de descontos e não duplicados nas restantes rubricas. Não equiparar coincidência aritmética a conformidade laboral. Estado de evidência é declaração do utilizador, não verificação independente. Não presumir datas de fecho, elegibilidade ou majorações ILUNION. Manter calendário demonstrativo existente até implementar calendário multi-mês e integração com motor.
