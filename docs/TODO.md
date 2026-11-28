@@ -18,3 +18,10 @@
 | P2 | Testes integração UI, Safari iPhone físico, WCAG 2.2 AA e auditoria segurança | Pendente |
 | P2 | Calibração com recibos anonimizados e aceitação | Pendente |
 | P3 | Publicação | Bloqueada até autorização expressa |
+
+## Seguimento da revisão visual 0.2.1
+- [x] Aplicar iconografia, alinhamento de valores e critérios demonstrativos no ramo main.
+- [ ] Confirmar publicação do GitHub Pages e execução em browser real.
+- [ ] Testar em iPhone físico, tamanhos móveis, teclado, modo escuro e acessibilidade.
+- [ ] Integrar a interface revista na versão local mais recente, preservando as alterações de cálculo.
+- [ ] Completar ligação ao motor, armazenamento seguro e validação fiscal antes de utilização real.
