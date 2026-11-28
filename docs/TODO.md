@@ -25,3 +25,12 @@
 - [ ] Testar em iPhone físico, tamanhos móveis, teclado, modo escuro e acessibilidade.
 - [ ] Integrar a interface revista na versão local mais recente, preservando as alterações de cálculo.
 - [ ] Completar ligação ao motor, armazenamento seguro e validação fiscal antes de utilização real.
+
+## Seguimento 0.2.2
+- [x] Registo diário manual e comparação de minutos com RH.
+- [x] Conferência manual das rubricas, líquido declarado, banco e cartão; ligação ao calendário.
+- [x] Critérios documentais e fontes de referência.
+- [ ] Executar testes reais de browser, Safari, acessibilidade e regressão integral.
+- [ ] Validar a publicação Pages da revisão.
+- [ ] Calendário multi-mês, classificação completa de ausências, controlo de intervalos individuais, mudança de hora e regras de fecho.
+- [ ] Integrar motor local mais recente e validação fiscal/contratual; persistência privada, recibos, histórico e relatórios.
