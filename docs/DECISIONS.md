@@ -17,3 +17,6 @@
 - D12 (escopo): cálculo de duração noturna suportado; processamento por data civil exige repartição explícita e verificação DST. Feriados calculados segundo versão atual do calendário, não garantia de legislação futura.
 - D13 (escopo): fecho por dia de corte de cada rubrica, mês seguinte se posterior ao corte, mediante configuração explícita. Não integra transferências de meses anteriores, nem confirma automaticamente pagamento no dia 25.
 - D14 (escopo): as ausências requerem classificação expressa; o desconto proporcional por hora só é feito com regra confirmada e sem estado incompatível. Não simula prestações sociais.
+
+## D15 — Revisão visual remota 0.2.1 (28/11/2026)
+Aprovada a proposta de interface mais limpa e iconografia linear. Mantêm-se dados fictícios, navegação, tema escuro e motor remoto existente. Adotados SVG inline e numerais tabulares para não depender de fontes externas. Critérios em secção expansível para explicar o exemplo sem sobrecarregar o resumo. Valores não confirmados não são substituídos por zero. Não é uma integração com os motores locais posteriores.
